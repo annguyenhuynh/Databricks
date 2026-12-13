@@ -12,6 +12,7 @@ https://www.youtube.com/watch?v=bIIC44n2Dss
 * An S3 bucket for data storage 
 
 ### Project DAG 
-![alt text](Image 12-13-26 at 10.58 AM.png)
+[![alt text](Image 12-13-26 at 10.58 AM.png)]
+
 
 
